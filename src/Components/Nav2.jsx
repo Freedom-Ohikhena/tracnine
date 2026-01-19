@@ -1,6 +1,6 @@
 import React from 'react'
 import { useLocation } from "react-router-dom";
-import noti from './icon.png'
+import noti from './Icon.png'
 import Help from './Help';
 import conclase from './conclase.png'
 import { useNavigate } from "react-router-dom";
